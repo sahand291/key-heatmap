@@ -10,8 +10,30 @@ const compat = new FlatCompat({
 });
 
 const eslintConfig = [
-  ...compat.extends("next/core-web-vitals", "next/typescript"),
+  ...compat.extends(
+    "next/core-web-vitals",
+    "next/typescript",
+    "plugin:prettier/recommended",
+  ),
   {
+    // plugins: ['prettier'],
+    // rules: {
+    //   'prettier/prettier': [
+    //       'error',
+    //     {
+    //       trailingComma: 'all',
+    //       semi: false,
+    //       tabWidth: 2,
+    //       printWidth: 80,
+    //       endOfLines: 'auto',
+    //       arrowParens: 'always',
+    //       plugins: [ 'prettier-plugin-tailwindcss']
+    //     },
+    //     {
+    //       usePrettierrc: false,
+    //     }
+    //   ]
+    // },
     ignores: [
       "node_modules/**",
       ".next/**",
